@@ -1,28 +1,28 @@
 const questions = [
     {
-        question: "What is the capital of Malaysia?",
-        answers: ["Kuala Lumpur", "Johor Bahru", "Kuching", "Penang"],
-        correct: "Kuala Lumpur"
+        question: "What is my name ho?",
+        answers: ["emmanuel sadhar", "imaproudlesbana", "woxihuanbicingling", "ariana grande"],
+        correct: "imaproudlesbana"
     },
     {
-        question: "Which planet is known as the Red Planet?",
-        answers: ["Earth", "Mars", "Jupiter", "Venus"],
-        correct: "Mars"
+        question: "What is my ambition?",
+        answers: ["ghost hunter", "prince", "myself", "idk"],
+        correct: "idk"
     },
     {
-        question: "How many days are there in a week?",
-        answers: ["5", "6", "7", "8"],
-        correct: "7"
+        question: "what would you do when you are okay so he say yes would go?",
+        answers: ["she knew", "i said god bless him", "mama that burn", "hi yall"],
+        correct: "i said god bless him"
     },
     {
-        question: "What is the largest ocean?",
-        answers: ["Atlantic", "Indian", "Arctic", "Pacific"],
-        correct: "Pacific"
+        question: "What is the largest thing on earth?",
+        answers: ["you", "jupiter", "Arctic", "my voluptuous ass"],
+        correct: "my voluptuous ass"
     },
     {
-        question: "Which animal is known as the King of the Jungle?",
-        answers: ["Tiger", "Lion", "Elephant", "Leopard"],
-        correct: "Lion"
+        question: "Who is my opps?",
+        answers: ["hong", "demon", "no opps cuz we kind asf", "ho"],
+        correct: "hong"
     }
 ];
 
