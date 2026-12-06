@@ -1,0 +1,2 @@
+# tteokibeomi
+first time 
